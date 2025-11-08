@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url("https://fonts.cdnfonts.com/css/cera-round-pro-demo");
+main .container a {
+  text-decoration: none;
+  color: #aaaaaa;
+  display: inline-block;
+  margin: 100px 0 60px;
+  font-family: "open sans", sans-serif;
+  font-size: 18px;
+  padding: 0 10px;
+}
+main .container a:hover {
+  text-decoration: underline;
+  color: #bb2339;
+  transition: 0.3s;
+}
+main center h1 {
+  font-size: 35px;
+  font-family: "Cera Round Pro DEMO", sans-serif;
+  font-weight: 700;
+}
+main .container .news {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 20px;
+}
+main .container .news .news-in {
+  border-radius: 15px;
+  margin: 90px 0;
+  border: 2px solid rgb(248, 248, 248);
+}
+main .container .news .news-in img {
+  width: 100%;
+}
+main .container .news .news-in h3 {
+  font-family: "Cera Round Pro DEMO", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  padding: 0 20px;
+}
+main .container .news .news-in p {
+  font-family: "open sans", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #aaaaaa;
+  padding: 0 20px;
+}
+main .container .news .news-in .news-in-bottom {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .container .news .news-in .news-in-bottom h5 {
+  font-family: "Cera Round Pro DEMO", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 4%;
+  color: #bb2339;
+}
+main .container .news .news-in .news-in-bottom h6 {
+  font-family: "open sans", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #aaaaaa;
+}
+main button {
+  background-color: transparent;
+  border: 2px solid #bb2339;
+  border-radius: 25px;
+  padding: 12px 20px;
+  font-weight: 500;
+}
+main button:hover {
+  background-color: #bb2339;
+  color: #ffffff;
+  transition: 0.7s;
+}
+
+@media (max-width: 780px) {
+  .news {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)) !important;
+    gap: 20px;
+  }
+}

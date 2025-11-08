@@ -1,0 +1,183 @@
+@import "./variables";
+@import "./mixin";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  background: $pr-color;
+  nav {
+    background: $pr-color;
+    width: 100%;
+    z-index: 999;
+    position: fixed;
+    .container {
+      @include flex-all;
+      ul {
+        list-style: none;
+        @include flex-all;
+        li {
+          margin-right: 30px;
+          a {
+            text-decoration: none;
+            color: $sec-color;
+            font-family: $font-family;
+            font-size: 18px;
+          }
+          button {
+            @include btn;
+          }
+        }
+      }
+      .menyu {
+        display: none;
+        position: relative;
+        .menyu-item {
+          cursor: pointer;
+          .menyu-link {
+            width: 50px;
+            height: 5px;
+            background-color: $sec-color;
+            margin: 5px 0;
+          }
+        }
+        .menyu-in {
+          display: none;
+          position: absolute;
+          top: 100%;
+          right: 0;
+          background: $pr-color;
+          padding: 20px;
+          min-width: 200px;
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+          z-index: 1000;
+          ul {
+            list-style: none;
+            @include flex-all;
+            li {
+              margin-right: 30px;
+              a {
+                text-decoration: none;
+                color: $sec-color;
+                font-family: $font-family;
+                font-size: 18px;
+              }
+              button {
+                @include btn;
+              }
+            }
+          }
+        }
+        &:hover .menyu-in {
+          display: block !important;
+        }
+      }
+    }
+  }
+}
+
+footer {
+  font-family: $font-family;
+  .container {
+    .foot-on {
+      display: block;
+      position: relative;
+      margin-bottom: -50px;
+      background-color: $pr-color;
+      color: $sec-color;
+      padding: 30px 0;
+      border: 2px solid $sec-color;
+      border-radius: 30px;
+      font-weight: 400;
+      h1 {
+        padding: 10px 0;
+        font-size: 48px;
+      }
+      input {
+        display: inline-block;
+        margin: 30px 0;
+        border: 1px solid $sec-color;
+        padding: 10px 50px;
+        border-radius: 50px;
+        background-color: $pr-color;
+        outline: none;
+        input::placeholder {
+          background-color: $pr-color;
+        }
+      }
+      button {
+        @include btn;
+        margin-left: 20px;
+      }
+    }
+  }
+  .foot-dawn {
+    background-color: $pr-color;
+    padding: 90px 0;
+    color: $sec-color;
+    .container {
+      .foot-dawn-in {
+        @include grid-secondry;
+        .foot-card {
+          color: $sec-color;
+          text-align: center;
+          line-height: 1.5;
+          h3 {
+            font-size: 32px;
+            font-weight: 400;
+            padding: 20px 0;
+          }
+          p {
+            font-size: 16px;
+            font-weight: 400;
+            padding: 20px 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 780px) {
+  header {
+    nav {
+      .container {
+        a {
+          img {
+            width: 150px;
+          }
+        }
+        ul {
+          display: none;
+        }
+        .menyu {
+          display: block;
+        }
+      }
+    }
+  }
+  footer {
+    .foot-on {
+      h1 {
+        font-size: 24px;
+      }
+      input {
+        width: 80%;
+        padding: 10px 20px;
+      }
+    }
+    .foot-dawn-in {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)) !important;
+      gap: 20px;
+    }
+  }
+}

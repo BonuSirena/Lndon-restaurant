@@ -1,0 +1,30 @@
+@mixin flex-all {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin btn {
+    padding: 10px 20px;
+    border: 2px solid $sec-color;
+    border-radius: 25px;
+    background-color: transparent;
+    color: $sec-color;
+    &:hover {
+        background-color: $sec-color;
+        color: $pr-color;
+        transition: 0.3s;
+    }
+}
+
+@mixin grid-first {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 20px;
+}
+
+@mixin grid-secondry {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 20px;
+}

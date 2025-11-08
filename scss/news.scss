@@ -1,0 +1,98 @@
+@import "./variables";
+@import "./mixin";
+main {
+  .container {
+    a {
+      text-decoration: none;
+      color: #aaaaaa;
+      display: inline-block;
+      margin: 100px 0 60px;
+      font-family: $font-family;
+      font-size: 18px;
+      padding: 0 10px;
+      &:hover {
+        text-decoration: underline;
+        color: $pr-color;
+        transition: 0.3s;
+      }
+    }
+  }
+  center {
+    h1 {
+      font-size: 35px;
+      font-family: $font-family-2;
+      font-weight: 700;
+    }
+  }
+  .container {
+    .news {
+      @include grid-secondry;
+      .news-in {
+        border-radius: 15px;
+        margin: 90px 0;
+        border: 2px solid $tr;
+        img {
+          width: 100%;
+        }
+        h3 {
+          font-family: $font-family-2;
+          font-weight: 500;
+          font-size: 24px;
+          line-height: 32px;
+          letter-spacing: 0%;
+          text-transform: capitalize;
+          padding: 0 20px;
+        }
+        p {
+          font-family: $font-family;
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 24px;
+          letter-spacing: 0%;
+          color: #aaaaaa;
+          padding: 0 20px;
+        }
+        .news-in-bottom {
+          padding: 20px;
+          @include flex-all;
+          h5 {
+            font-family: $font-family-2;
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 4%;
+            color: $pr-color;
+          }
+          h6 {
+            font-family: $font-family;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #aaaaaa;
+          }
+        }
+      }
+    }
+  }
+  button {
+    background-color: transparent;
+    border: 2px solid $pr-color;
+    border-radius: 25px;
+    padding: 12px 20px;
+    font-weight: 500;
+    &:hover {
+      background-color: $pr-color;
+      color: $sec-color;
+      transition: 0.7s;
+    }
+  }
+}
+
+@media (max-width: 780px) {
+  .news {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)) !important;
+    gap: 20px;
+  }
+}

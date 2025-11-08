@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url("https://fonts.cdnfonts.com/css/cera-round-pro-demo");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  background: #bb2339;
+}
+header nav {
+  background: #bb2339;
+  width: 100%;
+  z-index: 999;
+  position: fixed;
+}
+header nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav .container ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav .container ul li {
+  margin-right: 30px;
+}
+header nav .container ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-family: "open sans", sans-serif;
+  font-size: 18px;
+}
+header nav .container ul li button {
+  padding: 10px 20px;
+  border: 2px solid #ffffff;
+  border-radius: 25px;
+  background-color: transparent;
+  color: #ffffff;
+}
+header nav .container ul li button:hover {
+  background-color: #ffffff;
+  color: #bb2339;
+  transition: 0.3s;
+}
+header nav .container .menyu {
+  display: none;
+  position: relative;
+}
+header nav .container .menyu .menyu-item {
+  cursor: pointer;
+}
+header nav .container .menyu .menyu-item .menyu-link {
+  width: 50px;
+  height: 5px;
+  background-color: #ffffff;
+  margin: 5px 0;
+}
+header nav .container .menyu .menyu-in {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #bb2339;
+  padding: 20px;
+  min-width: 200px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+header nav .container .menyu .menyu-in ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav .container .menyu .menyu-in ul li {
+  margin-right: 30px;
+}
+header nav .container .menyu .menyu-in ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-family: "open sans", sans-serif;
+  font-size: 18px;
+}
+header nav .container .menyu .menyu-in ul li button {
+  padding: 10px 20px;
+  border: 2px solid #ffffff;
+  border-radius: 25px;
+  background-color: transparent;
+  color: #ffffff;
+}
+header nav .container .menyu .menyu-in ul li button:hover {
+  background-color: #ffffff;
+  color: #bb2339;
+  transition: 0.3s;
+}
+header nav .container .menyu:hover .menyu-in {
+  display: block !important;
+}
+
+footer {
+  font-family: "open sans", sans-serif;
+}
+footer .container .foot-on {
+  display: block;
+  position: relative;
+  margin-bottom: -50px;
+  background-color: #bb2339;
+  color: #ffffff;
+  padding: 30px 0;
+  border: 2px solid #ffffff;
+  border-radius: 30px;
+  font-weight: 400;
+}
+footer .container .foot-on h1 {
+  padding: 10px 0;
+  font-size: 48px;
+}
+footer .container .foot-on input {
+  display: inline-block;
+  margin: 30px 0;
+  border: 1px solid #ffffff;
+  padding: 10px 50px;
+  border-radius: 50px;
+  background-color: #bb2339;
+  outline: none;
+}
+footer .container .foot-on input input::-moz-placeholder {
+  background-color: #bb2339;
+}
+footer .container .foot-on input input::placeholder {
+  background-color: #bb2339;
+}
+footer .container .foot-on button {
+  padding: 10px 20px;
+  border: 2px solid #ffffff;
+  border-radius: 25px;
+  background-color: transparent;
+  color: #ffffff;
+  margin-left: 20px;
+}
+footer .container .foot-on button:hover {
+  background-color: #ffffff;
+  color: #bb2339;
+  transition: 0.3s;
+}
+footer .foot-dawn {
+  background-color: #bb2339;
+  padding: 90px 0;
+  color: #ffffff;
+}
+footer .foot-dawn .container .foot-dawn-in {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 20px;
+}
+footer .foot-dawn .container .foot-dawn-in .foot-card {
+  color: #ffffff;
+  text-align: center;
+  line-height: 1.5;
+}
+footer .foot-dawn .container .foot-dawn-in .foot-card h3 {
+  font-size: 32px;
+  font-weight: 400;
+  padding: 20px 0;
+}
+footer .foot-dawn .container .foot-dawn-in .foot-card p {
+  font-size: 16px;
+  font-weight: 400;
+  padding: 20px 0;
+}
+
+@media (max-width: 780px) {
+  header nav .container a img {
+    width: 150px;
+  }
+  header nav .container ul {
+    display: none;
+  }
+  header nav .container .menyu {
+    display: block;
+  }
+  footer .foot-on h1 {
+    font-size: 24px;
+  }
+  footer .foot-on input {
+    width: 80%;
+    padding: 10px 20px;
+  }
+  footer .foot-dawn-in {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)) !important;
+    gap: 20px;
+  }
+}

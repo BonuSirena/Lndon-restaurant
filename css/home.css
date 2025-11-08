@@ -1,0 +1,203 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url("https://fonts.cdnfonts.com/css/cera-round-pro-demo");
+main .container a {
+  text-decoration: none;
+  color: #aaaaaa;
+  display: inline-block;
+  margin: 100px 0 60px;
+  font-family: "open sans", sans-serif;
+  font-size: 18px;
+  padding: 0 10px;
+}
+main .container a:hover {
+  text-decoration: underline;
+  color: #bb2339;
+  transition: 0.3s;
+}
+main .our-menyu {
+  padding-top: 130px;
+}
+main .our-menyu .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .our-menyu .container .first-tag {
+  background-color: #bb2339;
+  padding: 30px;
+  display: inline-block;
+  border-radius: 20px;
+  margin-bottom: 750px;
+}
+main .our-menyu .container .first-tag h1 {
+  font-family: "Cera Round Pro DEMO", sans-serif;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 54px;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+main .our-menyu .container .first-tag button {
+  padding: 10px 20px;
+  border: 2px solid #ffffff;
+  border-radius: 25px;
+  background-color: transparent;
+  color: #ffffff;
+  display: block;
+  margin: 15px !important;
+}
+main .our-menyu .container .first-tag button:hover {
+  background-color: #ffffff;
+  color: #bb2339;
+  transition: 0.3s;
+}
+main .our-menyu .container .tag-right .tag-in {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .our-menyu .container .tag-right .tag-in .secondary-tag {
+  border: 1px solid rgba(170, 170, 170, 0.6666666667);
+  border-radius: 15px;
+  margin-bottom: 40px;
+  margin: 10px;
+}
+main .our-menyu .container .tag-right .tag-in .secondary-tag h2 {
+  font-family: "open sans", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  text-align: center;
+  padding: 10px 20px;
+}
+main .our-menyu .container .tag-right .tag-in .secondary-tag h6 {
+  font-family: "open sans", sans-serif;
+  font-weight: 700;
+  font-size: 25px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #bb2339;
+  padding: 10px 0;
+}
+main .gallery {
+  background-color: rgb(248, 248, 248);
+  margin: 90px 0;
+  padding: 90px 0;
+}
+main .gallery .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+main .gallery .container .ins {
+  padding-top: 70px;
+}
+main .gallery .container .ins h5 {
+  font-family: "Cera Round Pro DEMO", sans-serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+}
+main .gallery .container .ins h1 {
+  font-family: "Cera Round Pro DEMO", sans-serif;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-align: center;
+  text-transform: capitalize;
+  padding: 10px 0;
+}
+main .gallery .container .ins p {
+  padding: 10px 0;
+  font-family: "open sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #aaaaaa;
+}
+main .gallery .container .ins button {
+  padding: 10px 20px;
+  border: 2px solid #bb2339;
+  border-radius: 25px;
+  background-color: transparent;
+  color: #bb2339;
+}
+main .gallery .container .ins button:hover {
+  background-color: #bb2339;
+  color: #ffffff;
+  transition: 0.3s;
+}
+main .gallery .container .image-container {
+  position: relative;
+  width: 301px;
+  height: 447px;
+  margin: 10px;
+  width: 100%;
+}
+main .gallery .container .image-container img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 14px;
+  transition: filter 0.3s ease;
+}
+main .gallery .container .image-container .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 20px;
+  border-radius: 14px;
+}
+main .gallery .container .image-container .overlay:hover {
+  opacity: 1;
+}
+main .gallery .container .image-container .overlay img {
+  width: 50px;
+  height: 50px;
+  margin: 200px 120px;
+}
+
+/* media qismi */
+@media (max-width: 780px) {
+  .our-menyu .container {
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 20px;
+  }
+  .our-menyu .first-tag {
+    gap: 20px;
+  }
+  .our-menyu .tag-in {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px !important;
+    width: 100%;
+  }
+  .our-menyu .tag-in .secondary-tag {
+    width: 80%;
+    gap: 20px;
+  }
+  .our-menyu .tag-in .secondary-tag img {
+    width: 100%;
+  }
+  .gallery .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)) !important;
+    gap: 20px;
+  }
+}

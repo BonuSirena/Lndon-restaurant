@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url("https://fonts.cdnfonts.com/css/cera-round-pro-demo");
+main a {
+  text-decoration: none;
+  color: #aaaaaa;
+  display: inline-block !important;
+  margin: 100px 0 60px;
+  font-family: "open sans", sans-serif;
+  font-size: 18px;
+  padding: 0 10px;
+}
+main a:hover {
+  text-decoration: underline;
+  color: #bb2339;
+  transition: 0.3s;
+}
+main center h1 {
+  font-family: "Cera Round Pro DEMO", sans-serif;
+  font-weight: 500;
+  font-size: 64px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-transform: capitalize;
+  color: #242424;
+  margin-bottom: 40px;
+}
+main .container .tags {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+  gap: 20px;
+}
+main .container .tags .first-tag {
+  display: inline-block;
+}
+main .container .tags .first-tag .tag {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  border: 1px solid #b6b2b2;
+  border-radius: 20px;
+  margin: 15px 0;
+  padding: 10px 40px;
+}
+main .container .tags .first-tag .tag i {
+  background-color: rgb(248, 248, 248);
+  padding: 10px 18px;
+  border-radius: 50px;
+  display: inline-block;
+}
+main .container .tags .first-tag .tag h2 {
+  font-family: "open sans", sans-serif;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 22px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  padding-left: 30px;
+}
+main .container .tags .first-tag .tag span {
+  color: #242424 !important;
+  opacity: 0.7;
+}
+main .container .tags .first-tag h1 {
+  font-family: "open sans", sans-serif;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 38px;
+  line-height: 34px;
+  letter-spacing: 0%;
+}
+main .container .tags .first-tag span {
+  color: #242424 !important;
+}
+main .container .tags .right-tag {
+  display: inline-block;
+  border-radius: 15px;
+  border: 1px solid #b6b2b2;
+  padding: 20px 40px;
+}
+main .container .tags .right-tag h1 {
+  font-family: "open sans", sans-serif;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 38px;
+  line-height: 34px;
+  letter-spacing: 0%;
+}
+main .container .tags .right-tag p {
+  font-family: "open sans", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #242424;
+  opacity: 0.7;
+  padding: 20px 0;
+}
+main .container .tags .right-tag .right-tag-in {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .container .tags .right-tag .right-tag-in input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-family: "open sans", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #242424;
+  opacity: 0.7;
+  display: inline-block !important;
+  border: 1px solid #b6b2b2;
+  border-radius: 20px;
+  padding: 20px 27px;
+  margin: 10px 5px;
+}
+main .container .tags .right-tag textarea {
+  width: 100%;
+  height: 150px;
+  border-radius: 25px;
+  border: 1px solid #b6b2b2;
+  font-size: 14px;
+  color: #4a4a4a;
+  padding: 20px 30px;
+  outline: none;
+}
+main .container .tags .right-tag button {
+  padding: 10px 50px;
+  margin: 20px 0;
+  border: 1px solid #bb2339;
+  border-radius: 25px;
+  background-color: #bb2339;
+  color: #ffffff;
+}
+main .container iframe {
+  width: 100%;
+  height: 50vh;
+}
+
+@media (max-width: 780px) {
+  .container .tags {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)) !important;
+    gap: 20px;
+  }
+  .container .tags .tag {
+    flex-wrap: no-wrap;
+  }
+  .container .tags .tag h2 span {
+    font-size: small;
+  }
+}
